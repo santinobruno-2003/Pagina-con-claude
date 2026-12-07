@@ -10,8 +10,8 @@
     tagline: "Web, contenido y publicidad para profesionales",
 
     contact: {
-      whatsapp: "5491132519490",
-      whatsappLabel: "11 3251-9490",
+      whatsapp: "5491173499877",
+      whatsappLabel: "11 7349-9877",
       whatsappMsg: "Hola! Vi la web y quiero que veamos mi caso.",
       instagram: "stackdigital.arg",
       instagramUrl: "https://www.instagram.com/stackdigital.arg/"

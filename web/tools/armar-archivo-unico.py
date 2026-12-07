@@ -12,7 +12,7 @@ import base64, os, sys
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SALIDA = os.path.join(os.path.dirname(RAIZ), "stackdigital-un-solo-archivo.html")
-VERSION = "?v=20261012"
+VERSION = "?v=20261207"
 
 SCRIPTS = ["lib/gsap.min.js", "lib/ScrollTrigger.min.js", "lib/manifest.js", "main.js"]
 BINARIOS = [

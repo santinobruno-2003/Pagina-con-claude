@@ -29,7 +29,7 @@ líneas. Eso manda a todo el mundo a la versión segura.
 
 ## Cada vez que cambies algo
 
-En `index.html` hay tres referencias con `?v=20261012`. Cambiá esa fecha por la
+En `index.html` hay tres referencias con `?v=20261207`. Cambiá esa fecha por la
 del día en que subís el cambio. Si no lo hacés, Hostinger puede seguir
 mostrando la versión vieja durante horas.
 
