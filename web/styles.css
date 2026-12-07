@@ -426,6 +426,7 @@ h1, h2, h3 { text-wrap: balance; line-height: 1.04; letter-spacing: -0.03em; fon
 .caso-fuente {
   margin-top: 1.1rem; font-size: .82rem; color: var(--dim); text-align: center;
 }
+.caso-link { margin-top: 1.4rem; text-align: center; }
 
 .caso-compare {
   display: grid; gap: 1.1rem; margin-top: clamp(2.5rem, 5vw, 3.5rem);

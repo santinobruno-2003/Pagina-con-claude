@@ -17,16 +17,17 @@
       instagramUrl: "https://www.instagram.com/stackdigital.arg/"
     },
 
-    // Caso con datos reales — Administrador de anuncios de Meta, 2 al 8 de octubre
+    // Caso con datos reales — Administrador de anuncios de Meta, un mes de campaña
     caso: {
       cliente: "Liza Lencería",
-      periodo: "2 al 8 de octubre",
+      periodo: "un mes",
+      publicacion: "https://www.instagram.com/p/DgFb_8ylPVA/",
       fuente: "Administrador de anuncios de Meta",
       metricas: [
-        { valor: 98,     sufijo: "",  label: "conversaciones iniciadas" },
-        { valor: 11461,  sufijo: "",  label: "personas alcanzadas" },
-        { valor: 393,    prefijo: "$", label: "por cada conversación" },
-        { valor: 7,      sufijo: " días", label: "de campaña" }
+        { valor: 634,    sufijo: "",  label: "conversaciones iniciadas" },
+        { valor: 115,    sufijo: " mil", label: "personas vieron los anuncios" },
+        { valor: 360,    prefijo: "$", label: "por cada conversación" },
+        { valor: 21,     sufijo: "", label: "consultas por día, promedio" }
       ]
     },
 
@@ -61,9 +62,9 @@
       {
         nombre: "Liza Lencería",
         rubro: "Lencería",
-        tipo: "Meta Ads",
+        tipo: "Tienda online + Meta Ads",
         anio: "2026",
-        nota: "98 consultas por WhatsApp en 7 días con unos USD 5 por día.",
+        nota: "Manejamos toda su venta online. 634 consultas por WhatsApp en un mes.",
         img: "assets/img/caso-liza.webp",
         url: ""
       }

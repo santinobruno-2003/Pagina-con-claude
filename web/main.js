@@ -222,6 +222,7 @@
       var target = parseFloat(el.dataset.count);
       if (isNaN(target)) return;
       var prefix = el.dataset.prefix || "";
+      var suffix = el.dataset.suffix || "";
       var dur = 1500;
       var t0 = null;
 
@@ -229,9 +230,9 @@
         if (t0 === null) t0 = ts;
         var p = Math.min((ts - t0) / dur, 1);
         var eased = 1 - Math.pow(1 - p, 3);
-        el.textContent = prefix + formatNum(target * eased);
+        el.textContent = prefix + formatNum(target * eased) + suffix;
         if (p < 1) requestAnimationFrame(step);
-        else el.textContent = prefix + formatNum(target);
+        else el.textContent = prefix + formatNum(target) + suffix;
       };
 
       requestAnimationFrame(step);
